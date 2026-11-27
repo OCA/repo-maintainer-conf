@@ -18,3 +18,17 @@ community-maintainers-psc-representative:
   name: Community maintainers psc representative
   representatives:
     - sbidoul
+community-documentation-maintainers:
+  members:
+    - arielbarreiros96
+    - GuillemCForgeFlow
+    - jbaudoux
+    - yostashiro
+    - TumbaoJu
+  name: Responsible of Documentation of Community (Skill, guides...)
+  representatives: []
+community-documentation-maintainers-psc-representative:
+  members: []
+  name: Community Documentation maintainers psc representative
+  representatives:
+    - etobella
