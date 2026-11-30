@@ -6,7 +6,7 @@ psc/barcode.yml: 696588a4b7d3b9f89b56ad76e89f94df
 psc/board.yml: f0012a85943989ddafb77633d3e8c232
 psc/brand.yml: 9b72471cc99ae77a29d688f8bcda0b49
 psc/cim.yml: 90ce65d83ef600025ece92220144688a
-psc/community.yml: 845c70f73f5bc3bda78810dad1fa17da
+psc/community.yml: c02456ebad5c8dc6650e0e85c63dbf61
 psc/connector.yml: 53e47f39f0fc94d6b073be5cb9b1f1a9
 psc/cooperative.yml: a1c482a253fd87459d6bfc8b13945323
 psc/core.yml: 21732a1b9322ad17595850b67efd191e
@@ -125,7 +125,7 @@ repo/multi.yml: 0c8cbc84502c6d01704883debd7973e0
 repo/oca.recipe.odoo.yml: 9ef093e3abe33cd7f9efb58311bdcb6b
 repo/oca.yml: 504374e106c5b68e2c5c39c5acc321f7
 repo/ocb.yml: 430c3fd7be3362f78e4eb0d9fe124d5c
-repo/odoo-community.yml: fd14b899bed15c721359907454a01646
+repo/odoo-community.yml: 8feb51ace0242908a3a4c40ed25f71dc
 repo/odoorpc.yml: 61a6e6e588a33cae15072b2dfa37e587
 repo/openupgrade.yml: 879da5a4af034e1eafdee821bbce1c36
 repo/operating.yml: 4a982607d7beae332ce13113a2c2cf6c
