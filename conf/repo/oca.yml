@@ -24,8 +24,8 @@ oca-custom:
   category: Oca
   default_branch: "18.0"
   name: Custom module for oca instance
-  psc: board
-  psc_rep: board
+  psc: internaltools
+  psc_rep: internaltools
   manual_branch_mgmt: true
 oca-apps-store:
   branches:
