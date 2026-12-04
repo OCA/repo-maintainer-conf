@@ -64,6 +64,7 @@ psc/storage.yml: edb92f1b1bb9acafaaac33da0fc08be3
 psc/sustainability.yml: facb0eae8dd6a671af3720c429bc5404
 psc/tier-validation.yml: 46b76458d308347ff876be4fa4c404c4
 psc/tools.yml: bd3eb8486e95151a7b21155d773e7f98
+psc/triple_discount.yml: 329b3a273296fe73d1d602d27a61bc72
 psc/vcp.yml: 725cca2a50b11b157ef239cfbbe229ab
 psc/vertical.yml: 3e5f74f7c81e2139077546463baaf22f
 psc/web.yml: c6c0a8d7465e6a92061206d7ff70152a
@@ -164,6 +165,7 @@ repo/survey.yml: 66ea47c5fed90e4320ae19de8ae4ed19
 repo/sustainability.yml: b1411aab65d0e06501a3343480f5887b
 repo/tier-validation.yml: 005f911b760b34a18804dc75fa714870
 repo/timesheet.yml: cf1ecec85bd3d768e5f217b74d870039
+repo/triple_discount.yml: 993ba3f305169c68f339de3383dab816
 repo/vcp.yml: c7a93f092e9c95f194d765d371f85a98
 repo/vertical.yml: 5b79ed0e239aaa0694b1f9517fa1c710
 repo/wallet.yml: 60f13cfc15f37f3da3b7000b55c086ea
