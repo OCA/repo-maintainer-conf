@@ -1,0 +1,12 @@
+subscriptions:
+  branches:
+    - "16.0"
+    - "17.0"
+    - "18.0"
+    - "19.0"
+    - "20.0"
+  category: Subscription
+  default_branch: "19.0"
+  name: Subscriptions
+  psc: subscription-maintainers
+  psc_rep: subscription-maintainers-psc-representative
