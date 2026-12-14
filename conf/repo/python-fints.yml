@@ -1,0 +1,7 @@
+python-fints:
+  branches: []
+  category: L10n
+  default_branch: master
+  name: Fork of python-fints, a pure-python FinTS 3.0 implementation for German banks
+  psc: python-fints-maintainers
+  psc_rep: python-fints-maintainers-psc-representative

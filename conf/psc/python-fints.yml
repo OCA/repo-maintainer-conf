@@ -1,0 +1,11 @@
+python-fints-maintainers:
+  members:
+    - mt-software-de
+  name: Python FinTS maintainers
+  representatives:
+    - mt-software-de
+python-fints-maintainers-psc-representative:
+  members:
+    - mt-software-de
+  name: Python FinTS maintainers psc representative
+  representatives: []
