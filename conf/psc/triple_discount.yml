@@ -18,6 +18,8 @@ triple-discount-maintainers:
     - ps-tubtim
     - jbaudoux
   name: Triple Discount maintainers
+  representatives:
+    - tafaRU
 triple-discount-psc-representative:
   members:
     - tafaRU
