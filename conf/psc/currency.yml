@@ -1,4 +1,8 @@
 currency-maintainers:
-  members: []
+  members:
+    - pedrobaeza
+    - miquelpascual
+    - peluko00
   name: Maintainers of currency repository
-  representatives: []
+  representatives:
+    - pedrobaeza
