@@ -1,7 +1,8 @@
 currency-maintainers:
   members:
-    - alexey-pelykh
-    - JordiBForgeFlow
-    - LoisRForgeFlow
+    - pedrobaeza
+    - miquelpascual
+    - peluko00
   name: Maintainers of currency repository
-  representatives: []
+  representatives:
+    - pedrobaeza
