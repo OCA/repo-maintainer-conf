@@ -1,0 +1,13 @@
+subscription-maintainers:
+  members:
+    - jelenapoblet
+    - rrebollo
+    - chrisandrewmann
+  name: Subscription maintainers
+  representatives:
+    - jelenapoblet
+subscription-maintainers-psc-representative:
+  members: []
+  name: Subscription maintainers psc representative
+  representatives:
+    - jelenapoblet
